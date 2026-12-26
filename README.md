@@ -1,2 +1,3 @@
-# achievel-website
-Public website for achievel LLC
+# Achievel website
+
+The files of achievelsolutions.com, shown by GitHub Pages from the main branch.

@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Achievel Website</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Achievel home">
+      <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><path d="M7 58 L32 8 L57 58" fill="none" stroke="#E9EEF7" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 45 H29 V36 H40" fill="none" stroke="#FF8A5C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Achievel</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#industries">Industries</a></li>
+      <li><a href="#approach">Approach</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a class="btn btn-primary" href="#contact">Talk to us</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="status"><span class="dot"></span>AI agents for every industry</span>
+        <h1>Agents that move your business up a level.</h1>
+        <p class="lede">Achievel builds AI agents that take on real work across your systems, from answering customers to processing invoices, with your people approving the steps that matter.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#contact">Plan your first agent</a>
+          <a class="btn btn-ghost" href="#services">Explore services</a>
+        </div>
+      </div>
+      <figure class="runlog" aria-label="Example of an agent working through an invoice exception">
+        <div class="runlog-head"><span>Example: invoice exception agent</span><span class="live">running</span></div>
+        <ol>
+          <li><span class="mark">✓</span><span>Read new invoice from the accounts inbox</span></li>
+          <li><span class="mark">✓</span><span>Extract vendor, amount and PO number</span></li>
+          <li><span class="mark">✓</span><span>Match against the purchase order in the ERP</span></li>
+          <li class="flag"><span class="mark">!</span><span>Amount is 4% above the PO. Drafted a query to the vendor</span></li>
+          <li class="wait"><span class="mark">◆</span><span>Waiting for Finance to approve before sending</span></li>
+        </ol>
+        <figcaption class="runlog-foot">Illustrative workflow. Every agent we build logs each step like this.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Levels -->
+  <section class="section band" aria-labelledby="levels-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">The Achievel levels</span>
+        <h2 id="levels-title">Where is your business on the AI ladder?</h2>
+        <p class="lede">Most companies sit at level one or two. We help you take the next step, then the one after it.</p>
+      </div>
+      <div class="levels">
+        <div class="level"><span class="tag">LV 1</span><b>Explore</b><span>Teams try chat tools on their own.</span></div>
+        <div class="level"><span class="tag">LV 2</span><b>Pilot</b><span>One use case is tested with real data.</span></div>
+        <div class="level next"><span class="tag">LV 3 · next for most</span><b>Integrate</b><span>AI is built into core systems and workflows.</span></div>
+        <div class="level"><span class="tag">LV 4</span><b>Automate</b><span>Agents finish multi-step work with approvals.</span></div>
+        <div class="level"><span class="tag">LV 5</span><b>Agent-led</b><span>Teams of agents run whole processes, people steer.</span></div>
+      </div>
+      <p class="levels-note">Not sure where you are? <a href="#contact">Book a 30-minute call</a> and we'll map it with you.</p>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Services</span>
+        <h2 id="services-title">AI agents for every part of your business</h2>
+        <p class="lede">An AI agent is software that takes on a task, works through it in your systems, and checks with your team where it matters. We build them around the results you need.</p>
+      </div>
+      <div class="grid outcomes">
+        <article class="card">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></svg></div>
+          <span class="tag-label">Customers</span>
+          <h3>Serve customers and grow sales</h3>
+          <p>Answer questions, qualify leads and follow up, around the clock and in your brand's voice.</p>
+          <ul><li>Customer support and service desk</li><li>Lead qualification and booking</li><li>Sales research and follow-up</li></ul>
+        </article>
+        <article class="card">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></div>
+          <span class="tag-label">Operations</span>
+          <h3>Run operations and back office</h3>
+          <p>Take repetitive, multi-step work off your team's plate, with approvals where risk is real.</p>
+          <ul><li>Invoices, orders and reconciliation</li><li>Scheduling and supplier follow-up</li><li>HR and onboarding tasks</li></ul>
+        </article>
+        <article class="card">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div>
+          <span class="tag-label">Documents</span>
+          <h3>Handle documents and knowledge</h3>
+          <p>Read, summarize and draft from your files, so people find answers in seconds.</p>
+          <ul><li>Contract, form and claims review</li><li>Knowledge assistants for your team</li><li>Proposals, reports and summaries</li></ul>
+        </article>
+        <article class="card">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+          <span class="tag-label">Insights</span>
+          <h3>Make better decisions with data</h3>
+          <p>Turn your data into forecasts, alerts and plain-English answers to business questions.</p>
+          <ul><li>Demand and sales forecasting</li><li>Risk and anomaly alerts</li><li>Ask-your-data reporting</li></ul>
+        </article>
+      </div>
+
+      <div class="deliver">
+        <h3 class="deliver-title">Every project includes</h3>
+        <div class="deliver-grid">
+          <div><b>Strategy</b><span>We pick the tasks with the clearest payoff first.</span></div>
+          <div><b>Integration</b><span>Secure connections to your CRM, ERP, email and data.</span></div>
+          <div><b>Security and oversight</b><span>Permissions, approvals and a log of every action.</span></div>
+          <div><b>Training and support</b><span>Your team learns to use it, and we keep improving it.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Industries -->
+  <section class="section band" id="industries" aria-labelledby="industries-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Industries</span>
+        <h2 id="industries-title">Built around how your industry works</h2>
+        <p class="lede">Pick an industry to see examples of the agents we build for it.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Industries">
+        <button class="tab" role="tab" id="tab-retail" aria-controls="panel-retail" aria-selected="true">Retail and e-commerce</button>
+        <button class="tab" role="tab" id="tab-health" aria-controls="panel-health" aria-selected="false" tabindex="-1">Healthcare</button>
+        <button class="tab" role="tab" id="tab-finance" aria-controls="panel-finance" aria-selected="false" tabindex="-1">Financial services</button>
+        <button class="tab" role="tab" id="tab-mfg" aria-controls="panel-mfg" aria-selected="false" tabindex="-1">Manufacturing</button>
+        <button class="tab" role="tab" id="tab-logistics" aria-controls="panel-logistics" aria-selected="false" tabindex="-1">Logistics</button>
+        <button class="tab" role="tab" id="tab-realestate" aria-controls="panel-realestate" aria-selected="false" tabindex="-1">Real estate</button>
+        <button class="tab" role="tab" id="tab-pro" aria-controls="panel-pro" aria-selected="false" tabindex="-1">Professional services</button>
+        <button class="tab" role="tab" id="tab-edu" aria-controls="panel-edu" aria-selected="false" tabindex="-1">Education</button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-retail" aria-labelledby="tab-retail">
+        <div class="card"><span class="kicker">Customers</span><h3>Shopping assistant</h3><p>Answers product questions from your catalog, compares options and checks stock in real time.</p></div>
+        <div class="card"><span class="kicker">Documents</span><h3>Catalog enrichment</h3><p>Writes and cleans product titles, descriptions and attributes at scale.</p></div>
+        <div class="card"><span class="kicker">Insights</span><h3>Demand forecasting</h3><p>Predicts sales by product and store to guide buying and stock levels.</p></div>
+      </div>
+      <div class="panel" role="tabpanel" id="panel-health" aria-labelledby="tab-health" hidden>
+        <div class="card"><span class="kicker">Customers</span><h3>Patient intake and scheduling</h3><p>Collects details, checks insurance information and books the right slot.</p></div>
+        <div class="card"><span class="kicker">Documents</span><h3>Documentation support</h3><p>Drafts visit summaries and letters for clinicians to review and sign.</p></div>
+        <div class="card"><span class="kicker">Operations</span><h3>Prior authorization prep</h3><p>Gathers records and fills forms, then hands off to staff for submission.</p></div>
+      </div>
+      <div class="panel" role="tabpanel" id="panel-finance" aria-labelledby="tab-finance" hidden>
+        <div class="card"><span class="kicker">Operations</span><h3>Claims triage</h3><p>Sorts incoming claims, requests missing documents and routes edge cases to a person.</p></div>
+        <div class="card"><span class="kicker">Documents</span><h3>KYC review</h3><p>Checks identity documents and screening results and prepares a file for the analyst.</p></div>
+        <div class="card"><span class="kicker">Operations</span><h3>Reconciliation</h3><p>Matches transactions across systems and explains every break it finds.</p></div>
+      </div>
+      <div class="panel" role="tabpanel" id="panel-mfg" aria-labelledby="tab-mfg" hidden>
+        <div class="card"><span class="kicker">Documents</span><h3>Maintenance copilot</h3><p>Answers technicians' questions from manuals and past work orders.</p></div>
+        <div class="card"><span class="kicker">Insights</span><h3>Quality inspection</h3><p>Flags defects and trends from inspection data and images.</p></div>
+        <div class="card"><span class="kicker">Operations</span><h3>Supplier follow-up</h3><p>Chases late confirmations and updates delivery dates in your ERP.</p></div>
+      </div>
+      <div class="panel" role="tabpanel" id="panel-logistics" aria-labelledby="tab-logistics" hidden>
+        <div class="card"><span class="kicker">Customers</span><h3>Exception desk</h3><p>Watches shipments, flags delays early and drafts customer updates.</p></div>
+        <div class="card"><span class="kicker">Documents</span><h3>Document processing</h3><p>Reads bills of lading, invoices and customs forms and fills your systems.</p></div>
+        <div class="card"><span class="kicker">Insights</span><h3>Route and capacity planning</h3><p>Suggests loads and routes from orders, constraints and history.</p></div>
+      </div>
+      <div class="panel" role="tabpanel" id="panel-realestate" aria-labelledby="tab-realestate" hidden>
+        <div class="card"><span class="kicker">Customers</span><h3>Lead qualification</h3><p>Replies to inquiries in minutes, asks the right questions and books viewings.</p></div>
+        <div class="card"><span class="kicker">Documents</span><h3>Lease abstraction</h3><p>Pulls key dates, terms and clauses from leases into a clean summary.</p></div>
+        <div class="card"><span class="kicker">Customers</span><h3>Tenant support</h3><p>Handles maintenance requests and routes them to the right vendor.</p></div>
+      </div>
+      <div class="panel" role="tabpanel" id="panel-pro" aria-labelledby="tab-pro" hidden>
+        <div class="card"><span class="kicker">Documents</span><h3>Research assistant</h3><p>Gathers and summarizes sources, with citations your team can check.</p></div>
+        <div class="card"><span class="kicker">Documents</span><h3>Proposal drafting</h3><p>Builds first drafts from your past work and the client's brief.</p></div>
+        <div class="card"><span class="kicker">Documents</span><h3>Contract review</h3><p>Highlights risky clauses and missing terms against your playbook.</p></div>
+      </div>
+      <div class="panel" role="tabpanel" id="panel-edu" aria-labelledby="tab-edu" hidden>
+        <div class="card"><span class="kicker">Customers</span><h3>Tutoring assistant</h3><p>Guides students through course material at their own pace.</p></div>
+        <div class="card"><span class="kicker">Operations</span><h3>Admissions support</h3><p>Answers applicant questions and tracks missing documents.</p></div>
+        <div class="card"><span class="kicker">Documents</span><h3>Course content help</h3><p>Drafts quizzes, summaries and lesson plans for teachers to refine.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Approach -->
+  <section class="section" id="approach" aria-labelledby="approach-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Our approach</span>
+        <h2 id="approach-title">Four steps from idea to agents in production</h2>
+      </div>
+      <ol class="steps">
+        <li><span class="n">01</span><h3>Discover</h3><p>We map your workflows, data and goals, and agree on the metric that defines success.</p><span class="out">You get: a ranked use-case list</span></li>
+        <li><span class="n">02</span><h3>Prototype</h3><p>A working agent, tested on your real examples, so you see results early.</p><span class="out">You get: a working prototype</span></li>
+        <li><span class="n">03</span><h3>Deploy</h3><p>Integrated with your systems, with guardrails, approvals and monitoring in place.</p><span class="out">You get: a production release</span></li>
+        <li><span class="n">04</span><h3>Scale</h3><p>We measure, improve and add the next use case. That's how you reach the next level.</p><span class="out">You get: a roadmap for what's next</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section class="section band" id="why" aria-labelledby="why-title">
+    <div class="wrap why">
+      <div>
+        <span class="eyebrow">Why Achievel</span>
+        <h2 id="why-title">AI that earns its place in your business</h2>
+        <p class="lede">We build fewer, better things, and we stay until they work.</p>
+      </div>
+      <div class="grid">
+        <div class="card"><h3>People stay in control</h3><p>Agents ask for approval where risk is real, and every action is logged.</p></div>
+        <div class="card"><h3>Outcomes first</h3><p>Each project starts with a measurable goal you choose, not a technology.</p></div>
+        <div class="card"><h3>Model-neutral</h3><p>We use the right model for each task, so you're never locked to one vendor.</p></div>
+        <div class="card"><h3>Secure by default</h3><p>Least-privilege access, your data stays yours, and nothing trains on it without consent.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">Common questions</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>What exactly is an AI agent?</summary>
+          <p>An AI agent is software that is given a task, such as handling a customer request or checking an invoice. It works through the steps in your systems and finishes the job, asking a person to approve anything important. Some agents mostly answer questions; others complete whole workflows. We build whichever your business needs.</p>
+        </details>
+        <details>
+          <summary>How long does a first project take?</summary>
+          <p>Most first projects reach a working prototype within a few weeks of discovery. The exact timeline depends on your data, systems and approvals, and we agree it with you up front.</p>
+        </details>
+        <details>
+          <summary>Will our data be safe?</summary>
+          <p>Yes. We design for least-privilege access, keep data in the environments you approve, and log every action an agent takes. We follow your security and compliance requirements.</p>
+        </details>
+        <details>
+          <summary>Do we need a data team to get started?</summary>
+          <p>No. We handle the technical work and train your team to use and improve what we build.</p>
+        </details>
+        <details>
+          <summary>Which AI models do you use?</summary>
+          <p>We're model-neutral. We choose the model that best fits each task on quality, cost, speed and data requirements.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-grid">
+      <div class="contact-copy">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contact-title">Which task should your first agent take on?</h2>
+        <p>Tell us about your business and goals. We'll reply within one business day to set up a free 30-minute discovery call.</p>
+        <ul class="contact-list">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:support@achievelsolutions.com">support@achievelsolutions.com</a></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a href="tel:+17329915317">732.991.5317</a></li>
+        </ul>
+      </div>
+      <!-- To receive messages, set this form's action to your form service (e.g. Formspree, Netlify Forms) and remove the preventDefault in script.js. -->
+      <form class="contact-form" id="contact-form" novalidate>
+        <label class="field" for="cf-name">Name<input id="cf-name" name="name" type="text" autocomplete="name" required></label>
+        <label class="field" for="cf-email">Work email<input id="cf-email" name="email" type="email" autocomplete="email" required></label>
+        <label class="field" for="cf-company">Company<input id="cf-company" name="company" type="text" autocomplete="organization"></label>
+        <label class="field" for="cf-industry">Industry
+          <select id="cf-industry" name="industry">
+            <option value="">Choose one</option>
+            <option>Retail and e-commerce</option>
+            <option>Healthcare</option>
+            <option>Financial services</option>
+            <option>Manufacturing</option>
+            <option>Logistics</option>
+            <option>Real estate</option>
+            <option>Professional services</option>
+            <option>Education</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label class="field full" for="cf-message">What would you like to achieve?<textarea id="cf-message" name="message" rows="4" required></textarea></label>
+        <div class="form-foot">
+          <button class="btn btn-primary" type="submit">Send message</button>
+          <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <a class="brand" href="#top" aria-label="Back to top">
+      <svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><path d="M7 58 L32 8 L57 58" fill="none" stroke="#E9EEF7" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 45 H29 V36 H40" fill="none" stroke="#FF8A5C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Achievel</span>
+    </a>
+    <nav aria-label="Footer">
+      <a href="#services">Services</a>
+      <a href="#industries">Industries</a>
+      <a href="#approach">Approach</a>
+      <a href="about.html">About</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span>© <span id="year">2026</span> Achievel. All rights reserved.</span>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
